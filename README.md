@@ -5,9 +5,9 @@ This repository provides source code for the paper *"Curriculum Learning and Dom
   Which training strategy produces more robust PPO policies under variations of *dof_damping* in MuJoCo HalfCheetah: curriculum learning or flat domain randomisation?
 
 ## Strategies
-  - baseline : fixed default damping throughout training
-  - curriculum_damping : progressively expanding damping range (4 stages)
-  - flat_damping : full damping range from step 0, no staging
+  - **baseline:** fixed default damping throughout training
+  - **curriculum_damping:** progressively expanding damping range (4 stages)
+  - **flat_damping:** full damping range from step 0, no staging
 
 ## Scope
   We modify **only** the *dof_damping* parameter; everything else stays the same
